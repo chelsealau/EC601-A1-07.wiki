@@ -1,4 +1,4 @@
-# Relevant Libraries 
+## Relevant Libraries and Functions
 
 https://mediapipe.dev/ 
 * Offers open source cross-platform ML solutions for live and streaming media
@@ -14,7 +14,7 @@ http://dlib.net/python/index.html
 Relevant OpenCV Functionality
 * solvePnP and solvePnPRansac can be used to estimate pose 
 
-
+## Similar Projects
 
 Head Pose Estimation using MediaPipe and OpenCV:
 https://www.youtube.com/watch?v=-toNMaS4SeQ
